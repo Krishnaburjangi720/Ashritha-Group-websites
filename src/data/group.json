@@ -1,0 +1,28 @@
+{
+  "groupName": "Ashritha Group",
+  "siteTitleSuffix": "Ashritha Group",
+  "defaultDescription": "Corporate brand showcase for Ashritha Group — uniting Ashritha Supermarket and Ashritha Chit Funds.",
+  "placeholderNotice": "Sample & placeholder corporate details are clearly labeled wherever verified business records await final publication.",
+  "dock": {
+    "ariaLabel": "Switch Ashritha Group business",
+    "transitionMs": 820,
+    "businesses": [
+      {
+        "id": "supermarket",
+        "brandPrefix": "Ashritha",
+        "name": "Supermarket",
+        "tagline": "Fresh everyday neighborhood retail",
+        "homePath": "/supermarket",
+        "ariaLabel": "Switch to Ashritha Supermarket"
+      },
+      {
+        "id": "chit-funds",
+        "brandPrefix": "Ashritha",
+        "name": "Chit Funds",
+        "tagline": "Transparent group savings & stewardship",
+        "homePath": "/chit-funds",
+        "ariaLabel": "Switch to Ashritha Chit Funds"
+      }
+    ]
+  }
+}

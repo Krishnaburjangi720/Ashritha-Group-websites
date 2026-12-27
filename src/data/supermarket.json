@@ -1,0 +1,657 @@
+{
+  "brand": {
+    "name": "Ashritha Supermarket",
+    "subline": "Part of Ashritha Group",
+    "homePath": "/supermarket",
+    "themeColor": "#14583F"
+  },
+  "navigation": [
+    { "label": "Home", "to": "/supermarket" },
+    { "label": "About", "to": "/supermarket/about" },
+    { "label": "Experience", "to": "/supermarket/experience" },
+    { "label": "Gallery", "to": "/supermarket/gallery" },
+    { "label": "Stores & Contact", "to": "/supermarket/stores" }
+  ],
+  "mobileShortAction": {
+    "label": "Stores",
+    "to": "/supermarket/stores"
+  },
+  "privacyLink": {
+    "label": "Privacy",
+    "to": "/supermarket/privacy"
+  },
+  "home": {
+    "seoTitle": "Ashritha Supermarket — Everyday Essentials & Store Experience",
+    "seoDescription": "Ashritha Supermarket is the neighborhood retail flagship of Ashritha Group, focused on fresh produce, calm aisles, and quality customer care.",
+    "hero": {
+      "headline": "Fresh everyday essentials, close to home.",
+      "subheadline": "Vegetables, grains, chilled dairy, kitchen staples and household care — thoughtfully organized inside calm neighborhood stores.",
+      "image": "/assets/sm-hero-produce-counter.webp",
+      "alt": "Wooden crates of lemons, capsicum, oranges, aubergines, tomatoes, onions, leafy greens and potatoes on a deep green market counter in morning light",
+      "primaryCta": { "label": "Explore store experience", "to": "/supermarket/experience" },
+      "secondaryCta": { "label": "Store locations", "to": "/supermarket/stores" }
+    },
+    "intro": {
+      "badgeLines": ["Part of", "Ashritha Group"],
+      "parts": [
+        { "type": "text", "text": "Ashritha Supermarket is built around the rhythm of real kitchens: fresh greens " },
+        { "type": "pill", "image": "/assets/sm-zone-produce.webp", "alt": "Fresh vegetables", "bgPosition": "30% 40%", "bgSize": "cover" },
+        { "type": "text", "text": " for tonight, staple grains " },
+        { "type": "pill", "image": "/assets/sm-zone-rice-pulses.webp", "alt": "Bowls of rice and pulses", "bgPosition": "18% 40%", "bgSize": "330%" },
+        { "type": "text", "text": " for the month and cold dairy " },
+        { "type": "pill", "image": "/assets/sm-zone-dairy.webp", "alt": "Dairy bottles and curd pot", "bgPosition": "12% 30%", "bgSize": "260%" },
+        { "type": "text", "text": " for the morning." }
+      ]
+    },
+    "zonesPreview": {
+      "heading": "Six thoughtful zones under one roof",
+      "ctaLabel": "Explore store experience",
+      "ctaTo": "/supermarket/experience"
+    },
+    "interiorsPreview": {
+      "image": "/assets/sm-interior-aisle.webp",
+      "alt": "A long, uncluttered supermarket aisle with warm wooden shelves, green pendant lamps and fresh produce displays at the far end",
+      "heading": "A store built to be walked through unhurriedly",
+      "highlights": [
+        {
+          "title": "Clear architectural aisles",
+          "body": "Wide pathways and warm overhead pendant lighting frame every section cleanly, with fresh produce visible from the entrance."
+        },
+        {
+          "title": "Room to choose carefully",
+          "body": "Open crates and thoughtful shelf heights invite families to inspect freshness and select at their own pace."
+        }
+      ]
+    },
+    "storyPreview": {
+      "badge": "Placeholder story & vision",
+      "heading": "Rooted in everyday trust",
+      "body": "Ashritha Supermarket translates Ashritha Group's neighborhood commitment into clean store infrastructure, morning produce standards and warm hospitality.",
+      "ctaLabel": "Read our story & mission",
+      "ctaTo": "/supermarket/about"
+    },
+    "galleryPreview": {
+      "heading": "Inside our spaces",
+      "body": "A closer look at our store fronts, sunlit interiors, fresh produce counters and carefully curated departments.",
+      "ctaLabel": "Open full photo gallery",
+      "ctaTo": "/supermarket/gallery",
+      "images": [
+        {
+          "src": "/assets/sm-storefront-day.webp",
+          "alt": "Daytime view of Ashritha Supermarket storefront with striped awnings and produce crates",
+          "label": "Storefront exterior"
+        },
+        {
+          "src": "/assets/sm-interior-aisle.webp",
+          "alt": "Tidy central supermarket aisle with green pendant lamps",
+          "label": "Main aisle & lighting"
+        },
+        {
+          "src": "/assets/sm-service-bell.webp",
+          "alt": "Brass customer service desk bell beside fresh produce",
+          "label": "Help & care counter"
+        }
+      ]
+    },
+    "storeHighlight": {
+      "badge": "Placeholder flagship store",
+      "name": "Demo Market A",
+      "description": "Illustrative neighborhood flagship layout showing how each Ashritha Supermarket location is presented once address, hours and facilities are finalized.",
+      "image": "/assets/sm-storefront-day.webp",
+      "alt": "Illustrative Ashritha Supermarket storefront with green striped awnings and outdoor crates of fresh fruit",
+      "ctaLabel": "Locations & contact details",
+      "ctaTo": "/supermarket/stores"
+    },
+    "helpBands": {
+      "heading": "Plan your visit with clarity",
+      "items": [
+        {
+          "title": "Store locations & hours",
+          "subtitle": "View sample store locations, accessibility notes and opening schedules.",
+          "to": "/supermarket/stores"
+        },
+        {
+          "title": "Interiors & quality standards",
+          "subtitle": "See how fresh arrivals are checked, sorted and displayed through the day.",
+          "to": "/supermarket/experience"
+        },
+        {
+          "title": "Customer care & feedback",
+          "subtitle": "Contact information and in-store assistance principles.",
+          "to": "/supermarket/stores#contact"
+        }
+      ]
+    }
+  },
+  "about": {
+    "seoTitle": "About Ashritha Supermarket — Brand Story, Mission & Vision",
+    "seoDescription": "Learn about Ashritha Supermarket, its neighborhood brand story, mission, vision and connection to Ashritha Group.",
+    "hero": {
+      "headline": "A supermarket designed for ordinary days",
+      "floatingItems": [
+        { "src": "/assets/sm-float-greens.webp", "width": "22vw", "left": "-3%", "top": "15%", "angle": "-24deg", "delay": "0s" },
+        { "src": "/assets/sm-float-tomato.webp", "width": "15vw", "left": "80%", "top": "14%", "angle": "12deg", "delay": "-3s" },
+        { "src": "/assets/sm-float-eggplant.webp", "width": "19vw", "left": "81%", "top": "62%", "angle": "-30deg", "delay": "-5s" },
+        { "src": "/assets/sm-float-carrot.webp", "width": "17vw", "left": "4%", "top": "66%", "angle": "16deg", "delay": "-7s" },
+        { "src": "/assets/sm-float-lemon.webp", "width": "9vw", "left": "47%", "top": "80%", "angle": "24deg", "delay": "-2s" }
+      ]
+    },
+    "overview": {
+      "heading": "What we are built for",
+      "paragraphs": [
+        "Most grocery shopping is not a special event — it is onions for dinner, fresh milk for breakfast, staple grains for the month and snacks waiting at four o'clock. Ashritha Supermarket is crafted around those reliable daily visits.",
+        "By combining crisp spatial design, thoughtful lighting and friendly floor staff, we turn routine neighborhood errands into calm, reassuring experiences."
+      ]
+    },
+    "story": {
+      "badge": "Placeholder brand story — pending corporate verification",
+      "heading": "Our brand story",
+      "paragraphs": [
+        "Ashritha Supermarket was conceived within Ashritha Group with a straightforward observation: families deserve neighborhood stores that feel as orderly, well-lit and respectful of their time as any flagship urban destination.",
+        "Rather than overwhelming aisles with clutter, our concept places morning produce right at the threshold, surrounds shoppers with natural textures and warm pendant lighting, and backs every shelf with disciplined receiving and sorting routines.",
+        "As verified founding milestones and expansion stories are finalized by Ashritha Group leadership, this placeholder narrative will be updated with official dates, communities served and historical photography."
+      ]
+    },
+    "missionVision": {
+      "mission": {
+        "badge": "Placeholder mission statement",
+        "title": "Our Mission",
+        "statement": "To make fresh produce, trusted pantry staples and household essentials effortlessly accessible inside clean, well-organized neighborhood supermarkets where every visitor is treated with warmth and honesty."
+      },
+      "vision": {
+        "badge": "Placeholder vision statement",
+        "title": "Our Vision",
+        "statement": "To become the region's most trusted everyday retail benchmark — recognized for uncompromising freshness standards, dignified store infrastructure and lasting community relationships under Ashritha Group."
+      }
+    },
+    "groupSection": {
+      "sealText": "Part of Ashritha Group   Part of Ashritha Group   ",
+      "heading": "Part of Ashritha Group",
+      "description": "Ashritha Supermarket is the modern grocery retail pillar of Ashritha Group. Operating with its own specialized store infrastructure, visual identity and customer-care teams, it carries the group's ethos of everyday integrity onto every neighborhood street."
+    },
+    "purposeBand": {
+      "image": "/assets/sm-hero-produce-counter.webp",
+      "alt": "A vibrant market counter stocked with fresh crates of vegetables and fruit in warm morning light",
+      "statement": "Our purpose is clear: make it simple for families to bring home fresh, honest food every single day."
+    },
+    "corporateTable": {
+      "heading": "Corporate & verification summary",
+      "rows": [
+        { "label": "Brand name", "value": "Ashritha Supermarket (Retail Division of Ashritha Group)", "isPlaceholder": false },
+        { "label": "Registered legal entity", "value": "To be supplied by Ashritha Group [Placeholder]", "isPlaceholder": true },
+        { "label": "Corporate head office", "value": "Address pending official verification [Placeholder]", "isPlaceholder": true },
+        { "label": "Leadership & store directors", "value": "To be supplied and confirmed [Placeholder]", "isPlaceholder": true },
+        { "label": "Year of establishment", "value": "To be supplied once archival history is approved [Placeholder]", "isPlaceholder": true }
+      ]
+    }
+  },
+  "experience": {
+    "seoTitle": "In-Store Experience, Interiors & Quality Commitment — Ashritha Supermarket",
+    "seoDescription": "Discover Ashritha Supermarket's thoughtful interiors, store infrastructure, six sensory zones, freshness standards and customer commitment.",
+    "hero": {
+      "headline": "Inside the store",
+      "image": "/assets/sm-interior-aisle.webp",
+      "alt": "Long tidy store aisle framed by timber shelving and green pendant lighting leading to fresh produce"
+    },
+    "interiorsShowcase": {
+      "lead": "Good light, generous aisle width and shelves readable from a distance. A neighborhood store should let you orient yourself effortlessly — and make asking for assistance feel natural.",
+      "features": [
+        {
+          "title": "Ordered timber shelving",
+          "caption": "Category bays sit cleanly together at comfortable eye and reach levels without visual crowding.",
+          "image": "/assets/sm-interior-aisle.webp",
+          "alt": "Rows of jars and packs arranged neatly on warm wooden shelves",
+          "radius": "200px 200px 28px 28px",
+          "position": "4% 60%",
+          "scale": "1.5"
+        },
+        {
+          "title": "Warm, color-true lighting",
+          "caption": "Suspended green pendant fixtures cast even light so fresh leaves, spices and grains look completely natural.",
+          "image": "/assets/sm-interior-aisle.webp",
+          "alt": "Green pendant lights suspended evenly above the central supermarket aisle",
+          "radius": "50%",
+          "position": "43% 22%",
+          "scale": "3.2"
+        },
+        {
+          "title": "Front-threshold fresh crates",
+          "caption": "Open wooden produce tables greet visitors immediately inside the entrance for effortless selection.",
+          "image": "/assets/sm-hero-produce-counter.webp",
+          "alt": "Wooden crates overflowing with fresh produce in sunlit display",
+          "radius": "28px",
+          "position": "62% 96%",
+          "scale": "1.5"
+        }
+      ],
+      "infrastructureHeading": "Store infrastructure & environmental standards",
+      "infrastructureCards": [
+        {
+          "title": "Step-free wide aisles",
+          "detail": "Generous floor spacing accommodates family trolleys, baskets and senior visitors smoothly without bottlenecks.",
+          "tag": "Spatial flow"
+        },
+        {
+          "title": "Temperature-controlled dairy zone",
+          "detail": "Chilled storage and morning restocking keep milk, curd, butter and paneer consistently fresh.",
+          "tag": "Cold-chain care"
+        },
+        {
+          "title": "Hygienic backroom sorting",
+          "detail": "Dedicated receiving bays allow crates to be inspected and wiped before entering the main floor.",
+          "tag": "Back-of-house"
+        },
+        {
+          "title": "Clear wayfinding & checkout",
+          "detail": "Readable department headers and calm billing counters designed for swift, polite exits.",
+          "tag": "Customer comfort"
+        }
+      ]
+    },
+    "zonesSection": {
+      "heading": "Six distinct zones of the store",
+      "subtitle": "Rather than listing items or prices, explore how each physical zone shapes the daily rhythm of an Ashritha Supermarket.",
+      "zones": [
+        {
+          "id": "produce",
+          "title": "Produce Counter",
+          "shortTitle": "Produce",
+          "summary": "Seasonal vegetables, bright citrus and leafy greens laid out loose in breathable wooden crates so visitors inspect quality first-hand.",
+          "atmosphere": "Positioned at the store entrance under bright natural daylight.",
+          "image": "/assets/sm-zone-produce.webp",
+          "alt": "Fresh tomatoes, aubergines, lemons, capsicum, carrots and leafy greens arranged edge to edge",
+          "stripOffset": "0px",
+          "highlightStyle": "arch"
+        },
+        {
+          "id": "grains",
+          "title": "Rice & Pulses Bay",
+          "shortTitle": "Rice & pulses",
+          "summary": "The pantry foundation of everyday meals — aromatic rice varieties, lentils, beans and flours displayed in organized warmth.",
+          "atmosphere": "Dry, temperature-balanced shelving with clear batch presentation.",
+          "image": "/assets/sm-zone-rice-pulses.webp",
+          "alt": "Bowls filled with white rice, toor dal, moong, rajma and lentils on a mango yellow table",
+          "stripOffset": "60px",
+          "callouts": [
+            { "label": "Rice", "x": "22%", "y": "17%" },
+            { "label": "Toor dal", "x": "54%", "y": "8%" },
+            { "label": "Rajma", "x": "57%", "y": "92%" },
+            { "label": "Moong", "x": "80%", "y": "23%" }
+          ],
+          "highlightStyle": "bands"
+        },
+        {
+          "id": "dairy",
+          "title": "Chilled Dairy Corner",
+          "shortTitle": "Dairy",
+          "summary": "Morning milk, set curd, paneer and butter kept chilled near the front-side path for quick daily pickups.",
+          "atmosphere": "Quiet continuous refrigeration with early-morning replenishment.",
+          "image": "/assets/sm-zone-dairy.webp",
+          "alt": "Glass milk bottles, yellow butter on a green plate, clay curd pot and fresh paneer cubes",
+          "stripOffset": "210px",
+          "highlightStyle": "minimal"
+        },
+        {
+          "id": "kitchen",
+          "title": "Cooking & Spice Corner",
+          "shortTitle": "Cooking essentials",
+          "summary": "Whole and ground spices, cold-pressed oils, ghee and everyday seasonings curated around traditional home cooking.",
+          "atmosphere": "Warm terracotta accents highlight the aroma and craft of the kitchen.",
+          "image": "/assets/sm-zone-cooking-spices.webp",
+          "alt": "Stainless steel spice box displaying turmeric, chilli, cumin, mustard seed, coriander, pepper and cloves",
+          "stripOffset": "0px",
+          "highlightStyle": "bowl"
+        },
+        {
+          "id": "snacks",
+          "title": "Savories & Snacks Wall",
+          "shortTitle": "Snacks",
+          "summary": "Crisp regional savories, festive sweets and roasted teatime staples grouped for four-o'clock breaks and visiting guests.",
+          "atmosphere": "Warm hospitality displays celebrating local flavor traditions.",
+          "image": "/assets/sm-zone-snacks.webp",
+          "alt": "Golden laddoos on a brass platter beside murukku, roasted chana and banana chips",
+          "stripOffset": "40px",
+          "highlightStyle": "capsule"
+        },
+        {
+          "id": "home-care",
+          "title": "Home Care Aisle",
+          "shortTitle": "Home care",
+          "summary": "Everyday soaps, kitchen cleaners, laundry essentials and woven cloths tucked cleanly along the rear perimeter.",
+          "atmosphere": "Spacious, well-ventilated shelving separated cleanly from fresh food.",
+          "image": "/assets/sm-zone-home-care.webp",
+          "alt": "Clean cleaning bottles, stacked soap bars, sponge and folded household cloths against a warm yellow wall",
+          "stripOffset": "190px",
+          "highlightStyle": "ambient"
+        }
+      ]
+    },
+    "qualityPillars": {
+      "heading": "What we hold every store to",
+      "items": [
+        { "title": "Fresh", "description": "Produce sets the tone for the entire store and receives morning-first care and turnover." },
+        { "title": "Familiar", "description": "Staples, grains and spices chosen around how neighborhood households genuinely cook." },
+        { "title": "Orderly", "description": "Spotless aisles, upright displays and clear visual calm from entrance to exit." },
+        { "title": "Close by", "description": "Designed to feel like an effortless neighborhood walk rather than a crowded chore." }
+      ]
+    },
+    "freshnessProcess": {
+      "heading": "From crate to shelf",
+      "badge": "Placeholder standards — awaiting store sign-off",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Receive",
+          "description": "Every morning arrival of fresh vegetables and fruit is inspected at the receiving dock.",
+          "image": "/assets/sm-float-tomato.webp"
+        },
+        {
+          "step": "02",
+          "title": "Sort",
+          "description": "Bruised or overripe pieces are culled before crates ever reach the store floor.",
+          "image": "/assets/sm-float-carrot.webp"
+        },
+        {
+          "step": "03",
+          "title": "Display",
+          "description": "Crates are stocked in measured batches so produce breathes and nothing crushes underneath.",
+          "image": "/assets/sm-float-capsicum.webp"
+        },
+        {
+          "step": "04",
+          "title": "Refresh",
+          "description": "Store teams walk the produce tables repeatedly through the day to trim and replenish.",
+          "image": "/assets/sm-float-lemon.webp"
+        }
+      ]
+    },
+    "customerCommitment": {
+      "heading": "Our commitment to every shopper",
+      "points": [
+        {
+          "title": "Honest presentation",
+          "body": "Transparent packaging, unhurried picking of loose produce and clear billing receipts at every counter."
+        },
+        {
+          "title": "Respectful floor assistance",
+          "body": "Trained aisle staff ready to help reach high shelves, answer questions or carry bags when asked."
+        },
+        {
+          "title": "Neighborhood accountability",
+          "body": "Direct in-store feedback resolution at the help desk rather than hidden call-center queues."
+        }
+      ]
+    },
+    "kitchenInspiration": {
+      "heading": "Tonight, from these shelves",
+      "spriteImage": "/assets/sm-kitchen-bowls-grid.webp",
+      "dishes": [
+        {
+          "name": "Lemon rice",
+          "description": "Steamed rice bright with fresh lemon, turmeric, mustard seeds and crisp curry leaves.",
+          "bgPosition": "7.5% 7.5%",
+          "alt": "Green ceramic bowl of yellow lemon rice garnished with curry leaves"
+        },
+        {
+          "name": "Dal tadka",
+          "description": "Simmered toor dal finished with roasted cumin, garlic and red chillies in warm ghee.",
+          "bgPosition": "92.5% 7.5%",
+          "alt": "Brass bowl of spiced dal tadka topped with whole red chillies"
+        },
+        {
+          "name": "Curd rice",
+          "description": "Cooling rice folded with fresh set curd, tempered mustard and ruby pomegranate seeds.",
+          "bgPosition": "7.5% 92.5%",
+          "alt": "Steel bowl of cool curd rice topped with pomegranate seeds and herbs"
+        },
+        {
+          "name": "Vegetable sambar",
+          "description": "Slow-simmered lentils with garden carrots, drumsticks and green beans in tamarind broth.",
+          "bgPosition": "92.5% 92.5%",
+          "alt": "Terracotta clay bowl of hearty vegetable sambar"
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "seoTitle": "Photo Gallery — Ashritha Supermarket",
+    "seoDescription": "Visual showcase of Ashritha Supermarket exteriors, sunlit store aisles, produce displays and kitchen zones.",
+    "badge": "Visual showcase — stylized brand imagery",
+    "headline": "Supermarket gallery",
+    "subtitle": "Architectural fronts, warm store lighting, morning produce displays and the six curated zones inside Ashritha Supermarket.",
+    "items": [
+      {
+        "id": "gal-aisle",
+        "title": "Central Store Aisle",
+        "category": "Interiors & Infrastructure",
+        "caption": "Wide sunlit aisle with timber shelves, green pendant fixtures and fresh produce at the horizon.",
+        "image": "/assets/sm-interior-aisle.webp",
+        "alt": "Long supermarket aisle with wooden shelves and green pendant lights"
+      },
+      {
+        "id": "gal-counter",
+        "title": "Morning Produce Counter",
+        "category": "Fresh Standards",
+        "caption": "Breathable wooden crates displaying tomatoes, onions, greens, lemons, capsicum and seasonal fruit.",
+        "image": "/assets/sm-hero-produce-counter.webp",
+        "alt": "Fresh vegetable and fruit crates arranged on a green market counter"
+      },
+      {
+        "id": "gal-dayfront",
+        "title": "Daytime Neighborhood Storefront",
+        "category": "Exterior Architecture",
+        "caption": "Signature forest-green signage, striped awnings and welcoming entrance crates in warm daylight.",
+        "image": "/assets/sm-storefront-day.webp",
+        "alt": "Ashritha Supermarket daytime storefront with green striped awnings"
+      },
+      {
+        "id": "gal-evefront",
+        "title": "Evening Storefront Glow",
+        "category": "Exterior Architecture",
+        "caption": "Warm illuminated display windows and terracotta awnings welcoming evening neighborhood visits.",
+        "image": "/assets/sm-storefront-evening.webp",
+        "alt": "Ashritha Supermarket evening storefront with red awnings and glowing windows"
+      },
+      {
+        "id": "gal-harvest",
+        "title": "Harvest Overhead Study",
+        "category": "Produce Zone",
+        "caption": "Color and texture across daily farm arrivals — crisp greens, peppers, carrots and citrus.",
+        "image": "/assets/sm-zone-produce.webp",
+        "alt": "Overhead view of colorful fresh produce"
+      },
+      {
+        "id": "gal-pulses",
+        "title": "Grains & Pulses Display",
+        "category": "Staples Zone",
+        "caption": "Everyday rice varieties and colorful lentils arranged cleanly for effortless pantry replenishment.",
+        "image": "/assets/sm-zone-rice-pulses.webp",
+          "alt": "Bowls of white rice and assorted lentils on mango yellow background"
+      },
+      {
+        "id": "gal-dairy",
+        "title": "Morning Dairy Table",
+        "category": "Cold-Chain Zone",
+        "caption": "Chilled milk bottles, clay-pot curd, butter and fresh paneer kept cold in sunlit display.",
+        "image": "/assets/sm-zone-dairy.webp",
+        "alt": "Milk bottles, clay curd pot, butter and paneer cubes"
+      },
+      {
+        "id": "gal-spices",
+        "title": "Traditional Masala Tin",
+        "category": "Cooking Corner",
+        "caption": "Aromatic whole and ground spices forming the heart of home kitchen flavor.",
+        "image": "/assets/sm-zone-cooking-spices.webp",
+        "alt": "Steel spice box with seven culinary spices on terracotta background"
+      },
+      {
+        "id": "gal-snacks",
+        "title": "Teatime & Festive Snacks",
+        "category": "Snacks Wall",
+        "caption": "Golden laddoos, crisp murukku, roasted chana and banana chips.",
+        "image": "/assets/sm-zone-snacks.webp",
+        "alt": "Laddoos on brass plate beside murukku, chana and banana chips"
+      },
+      {
+        "id": "gal-homecare",
+        "title": "Household Care Shelf",
+        "category": "Home Care Zone",
+        "caption": "Neatly arranged cleaning essentials, gentle soaps and folded linens.",
+        "image": "/assets/sm-zone-home-care.webp",
+        "alt": "Home care bottles, soap bars, sponge and folded cloths"
+      },
+      {
+        "id": "gal-bell",
+        "title": "Customer Help Counter",
+        "category": "Service Infrastructure",
+        "caption": "Prompt, courteous floor support — always within reach when you need a hand.",
+        "image": "/assets/sm-service-bell.webp",
+        "alt": "Brass desk bell between a tomato and a lemon on a white service counter"
+      },
+      {
+        "id": "gal-kitchen",
+        "title": "From Shelf to Table",
+        "category": "Culinary Identity",
+        "caption": "Four everyday comfort bowls prepared from ingredients sourced across our six zones.",
+        "image": "/assets/sm-kitchen-bowls-grid.webp",
+        "alt": "Overhead grid of lemon rice, dal tadka, curd rice and sambar bowls"
+      }
+    ]
+  },
+  "stores": {
+    "seoTitle": "Store Locations & Contact Information — Ashritha Supermarket",
+    "seoDescription": "Find placeholder Ashritha Supermarket store locations, visiting hours, infrastructure highlights and customer care contact details.",
+    "hero": {
+      "headline": "Visit our stores",
+      "subtitle": "Explore our neighborhood store formats, visitor facilities and verified contact channels.",
+      "badge": "Sample locations — awaiting final address verification"
+    },
+    "locations": [
+      {
+        "id": "store-north",
+        "badge": "Sample store — Placeholder",
+        "name": "Demo Market A",
+        "area": "Sample Area North [Placeholder]",
+        "address": "To be supplied once verified street address is approved [Placeholder]",
+        "hours": "Daily operating hours to be confirmed [Placeholder]",
+        "phone": "Store desk number pending verification [Placeholder]",
+        "facilities": "Wide step-free aisles, morning produce deck, chilled dairy bay & help counter",
+        "image": "/assets/sm-storefront-day.webp",
+        "alt": "Daytime Ashritha Supermarket storefront with green striped awnings and outdoor fruit crates"
+      },
+      {
+        "id": "store-south",
+        "badge": "Sample store — Placeholder",
+        "name": "Demo Market B",
+        "area": "Sample Area South [Placeholder]",
+        "address": "To be supplied once verified street address is approved [Placeholder]",
+        "hours": "Daily operating hours to be confirmed [Placeholder]",
+        "phone": "Store desk number pending verification [Placeholder]",
+        "facilities": "Evening lit storefront, spacious trolley lanes, family checkout counters & parking bay [Placeholder]",
+        "image": "/assets/sm-storefront-evening.webp",
+        "alt": "Evening Ashritha Supermarket storefront with red striped awnings and warmly lit interior windows"
+      }
+    ],
+    "directoryNote": {
+      "heading": "About these sample store entries",
+      "body": "Both entries above are clearly marked placeholder demonstrations showing how verified store addresses, timings, telephone lines and accessibility facilities will be displayed once approved by Ashritha Group."
+    },
+    "contactSection": {
+      "heading": "How can we help?",
+      "bellImage": "/assets/sm-service-bell.webp",
+      "bellAlt": "A polished brass counter bell sitting between a ripe tomato and lemon on a clean white counter",
+      "guidanceItems": [
+        {
+          "question": "Checking an item or aisle location",
+          "answer": "Speak with any uniformed floor associate in the store. They can walk you to the right bay or check stock availability immediately."
+        },
+        {
+          "question": "Bills, exchanges or returns",
+          "answer": "Bring the item alongside your printed store receipt to the main help counter at the store where it was purchased. Formal policy details will be published once finalized."
+        },
+        {
+          "question": "Assistance while shopping",
+          "answer": "Let our entrance greeter know if you would appreciate assistance carrying heavier grain bags, reaching upper shelves or navigating the aisles."
+        },
+        {
+          "question": "Sharing feedback or a suggestion",
+          "answer": "You may speak directly with the on-duty store manager during any visit, or reach out via our verified group contact channels below once published."
+        }
+      ],
+      "beforeVisitHeading": "Helpful notes before you visit",
+      "beforeVisitSteps": [
+        { "title": "Check store hours", "body": "Confirm the nearest store location and seasonal opening schedule above." },
+        { "title": "Bring reusable bags", "body": "Separate bags for sturdy pantry grains and delicate leafy produce keep items fresh homeward." },
+        { "title": "Keep your receipt", "body": "Holding onto your printed bill ensures quick help-counter resolution for any query." }
+      ],
+      "channels": [
+        {
+          "label": "Customer Care Phone",
+          "description": "Direct store & customer assistance line for visiting hours and general inquiries.",
+          "value": "+91 00000 00000 [Placeholder — To be verified]",
+          "badge": "Placeholder number",
+          "variant": "mango"
+        },
+        {
+          "label": "Corporate & Care Email",
+          "description": "Written inquiries, supplier introductions and neighborhood store feedback.",
+          "value": "care@ashrithasupermarket.example [Placeholder]",
+          "badge": "Placeholder email",
+          "variant": "cream"
+        },
+        {
+          "label": "Head Office",
+          "description": "Ashritha Group retail administration and corporate correspondence office.",
+          "value": "Registered office address to be supplied [Placeholder]",
+          "badge": "Pending verification",
+          "variant": "tomato"
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "seoTitle": "Privacy Notice — Ashritha Supermarket",
+    "seoDescription": "Informational privacy statement for the Ashritha Supermarket corporate showcase website.",
+    "headline": "Privacy",
+    "badge": "Informational showcase — draft for approval",
+    "sections": [
+      {
+        "id": "what-site-is",
+        "title": "What this website is",
+        "body": "This website presents the corporate identity, store interiors, quality ethos and location details of Ashritha Supermarket. Every page is open to read without registration or accounts."
+      },
+      {
+        "id": "no-collection",
+        "title": "No personal data collection",
+        "body": "There are no sign-in forms, contact submission forms, online checkouts or payment portals on this website. Nothing you view or click transmits personal data to a server."
+      },
+      {
+        "id": "no-tracking",
+        "title": "No advertising trackers",
+        "body": "This static showcase does not run behavioral advertising pixels or third-party tracking profiles."
+      },
+      {
+        "id": "external-links",
+        "title": "Verified details & updates",
+        "body": "Any placeholder corporate details or store numbers marked on this site will be replaced with verified Ashritha Group records prior to public release."
+      }
+    ]
+  },
+  "footer": {
+    "headline": "Come in and see what is fresh.",
+    "columns": [
+      [
+        { "label": "About", "to": "/supermarket/about" },
+        { "label": "Store experience", "to": "/supermarket/experience" },
+        { "label": "Photo gallery", "to": "/supermarket/gallery" }
+      ],
+      [
+        { "label": "Stores & contact", "to": "/supermarket/stores" },
+        { "label": "Privacy notice", "to": "/supermarket/privacy" }
+      ]
+    ],
+    "groupNote": "Ashritha Supermarket is part of Ashritha Group.",
+    "placeholderNote": "Sample store details and placeholder corporate entries are marked clearly for approval.",
+    "watermark": "Ashritha"
+  }
+}

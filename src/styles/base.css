@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #132C46;
+}
+
+/* Skip to content link for keyboard & screen-reader users */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 9999;
+  padding: 12px 20px;
+  border-radius: 99px;
+  background: #FFBF38;
+  color: #192E25;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+  outline: 3px solid #14583F;
+  outline-offset: 2px;
+}
+
+/* Screen-reader only live announcements */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.showcase-viewport {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+.showcase-shell {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Radial circular reveal transition anchored at bottom-center dock */
+.showcase-shell--reveal {
+  animation: dockReveal 0.82s cubic-bezier(0.6, 0, 0.15, 1) both;
+}
+
+@keyframes dockReveal {
+  from {
+    clip-path: circle(0px at 50% min(calc(100vh - 52px), 92vh));
+  }
+  to {
+    clip-path: circle(165vmax at 50% min(calc(100vh - 52px), 92vh));
+  }
+}
+
+/* Subtle section entrance animation triggered by IntersectionObserver */
+[data-animate] {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-animate='pending'] {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+[data-animate='visible'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .showcase-shell--reveal {
+    animation: none !important;
+  }
+
+  [data-animate],
+  [data-animate='pending'],
+  [data-animate='visible'] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

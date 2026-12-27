@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stores</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="./sm.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Nunito:wght@700..1000&display=swap">
+<style>
+body{margin:0;background:#FFFAEF}
+</style>
+</helmet>
+<div class="sm"><header style="--hd:#FFFAEF;--hb:#14583F" class="s-top"><a class="s-logo" href="Main.dc.html"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#FFBF38"/><path d="M22 35c-8.500 0-12-6-11-14 5 0 9 2 11 6 2-4 6-6 11-6 1 8-2.500 14-11 14z" fill="#14583F"/><path d="M22 24c-3-4-3-10 0-15 3 5 3 11 0 15z" fill="#B63824"/></svg><span><b>Ashritha Supermarket</b>Part of Ashritha Group</span></a><nav aria-label="Main"><a href="Main.dc.html">Home</a><a href="SmDepartments.dc.html">Departments</a><a href="SmExperience.dc.html">Experience</a><a href="SmStores.dc.html" aria-current="page">Stores</a><a href="SmAbout.dc.html">About</a><a href="SmContact.dc.html">Contact</a></nav><a class="s-short" href="SmStores.dc.html">Stores</a><details class="s-menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></summary><div><a href="Main.dc.html">Home</a><a href="SmDepartments.dc.html">Departments</a><a href="SmExperience.dc.html">Experience</a><a href="SmStores.dc.html" aria-current="page">Stores</a><a href="SmAbout.dc.html">About</a><a href="SmContact.dc.html">Contact</a><a href="SmPrivacy.dc.html">Privacy</a></div></details></header><main>
+<section class="st-hero"><h1>Find your store</h1><div class="st-find"><div><label for="st-q">Store name or area</label><input id="st-q" type="search" placeholder="Try: Market A" value="{{ q }}" onChange="{{ type }}"></div><div><span class="lb" id="st-a">Area</span><div class="pills" role="group" aria-labelledby="st-a"><sc-for list="{{ areas }}" as="a" hint-placeholder-count="3"><button type="button" aria-pressed="{{ a.on }}" onClick="{{ a.pick }}">{{ a.name }}</button></sc-for></div></div></div></section>
+<p class="st-n" role="status">{{ count }}</p>
+<sc-if value="{{ showA }}" hint-placeholder-val="{{ true }}"><article class="store"><img src="./assets/5a3aea1991e751f561dcc4c095454fb5.webp" alt="Daytime storefront with green striped awnings and fruit crates"><div class="c"><span class="draft">Sample store</span><h2>Demo Market A</h2><dl><dt>Area</dt><dd>Sample Area North</dd><dt>Address</dt><dd>To be added when verified</dd><dt>Hours</dt><dd>To be added when verified</dd><dt>Facilities</dt><dd>To be added when verified</dd></dl></div></article></sc-if>
+<sc-if value="{{ showB }}" hint-placeholder-val="{{ true }}"><article class="store r"><img src="./assets/488ec8cb9f949c7365d34ebfe5502152.webp" alt="Evening storefront with red striped awnings and lit windows"><div class="c"><span class="draft">Sample store</span><h2>Demo Market B</h2><dl><dt>Area</dt><dd>Sample Area South</dd><dt>Address</dt><dd>To be added when verified</dd><dt>Hours</dt><dd>To be added when verified</dd><dt>Facilities</dt><dd>To be added when verified</dd></dl></div></article></sc-if>
+<sc-if value="{{ none }}" hint-placeholder-val="{{ false }}"><div class="none"><p class="big">No store matches that search.</p><p>Check the spelling, or look at every area.</p><button type="button" class="btn" style="border:0;font:inherit;font-weight:700;cursor:pointer" onClick="{{ clear }}">Show all stores</button></div></sc-if>
+<section class="st-note"><h3 style="font-size:30px">About these entries</h3><p>Both stores are fictional and are shown only to demonstrate the directory. No real address, phone number or opening time appears here until it has been verified.</p></section></main><footer class="s-foot"><div class="cols"><p class="big">Come in and see what is fresh.</p><ul><li><a href="SmAbout.dc.html">About</a></li><li><a href="SmDepartments.dc.html">Departments</a></li><li><a href="SmExperience.dc.html">Experience</a></li></ul><ul><li><a href="SmStores.dc.html">Stores</a></li><li><a href="SmContact.dc.html">Contact</a></li><li><a href="SmPrivacy.dc.html">Privacy</a></li></ul></div><div class="grp"><span>Ashritha Supermarket is part of Ashritha Group.</span><span>Store details and copy shown here are samples for approval.</span></div><div class="wm" aria-hidden="true">Ashritha</div></footer><div class="dockw"><nav class="dock" aria-label="Switch business"><a href="Main.dc.html" aria-current="page"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13h24l-2.500 13a2 2 0 0 1-2 1.500h-15a2 2 0 0 1-2-1.500z"/><path d="M10 13l4-8M22 13l-4-8M13 18v5M19 18v5"/></svg><span>Ashritha<b>Supermarket</b></span></a><a href="CfHome.dc.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><ellipse cx="16" cy="8" rx="10" ry="4"/><path d="M6 8v8c0 2.200 4.500 4 10 4s10-1.800 10-4V8M6 16v8c0 2.200 4.500 4 10 4s10-1.800 10-4v-8"/></svg><span>Ashritha<b>Chit Funds</b></span></a></nav></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3002}}'>
+class Component extends DCLogic {
+state = { q: '', area: 'All areas' };
+renderVals() {
+  const S = [{ n: 'Demo Market A', a: 'Sample Area North' }, { n: 'Demo Market B', a: 'Sample Area South' }];
+  const t = this.state.q.trim().toLowerCase(), ar = this.state.area;
+  const hit = S.map(s => (ar === 'All areas' || s.a === ar) && (!t || (s.n + ' ' + s.a).toLowerCase().includes(t)));
+  const k = hit.filter(Boolean).length;
+  return { q: this.state.q, type: e => this.setState({ q: e.target.value }), clear: () => this.setState({ q: '', area: 'All areas' }),
+    areas: ['All areas', 'Sample Area North', 'Sample Area South'].map(n => ({ name: n, on: n === ar ? 'true' : 'false', pick: () => this.setState({ area: n }) })),
+    showA: hit[0], showB: hit[1], none: k === 0, count: k === 1 ? '1 sample store' : k + ' sample stores' };
+}}
+</script>
+</body>
+</html>

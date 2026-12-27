@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visit checklist</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="./cf.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Inter:wght@400..700&amp;family=Playfair+Display:wght@400..600&amp;display=swap">
+<style>
+body{margin:0;background:#FAF8F2}
+</style>
+</helmet>
+<div class="cf"><header style="--hd:#FAF8F2" class="c-top"><div class="bar"><a class="c-logo" href="CfHome.dc.html"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="42.0" cy="23.0" r="2.600" fill="#B68C47"></circle><circle cx="39.5" cy="32.5" r="2.600" fill="#B68C47"></circle><circle cx="32.5" cy="39.5" r="2.600" fill="#B68C47"></circle><circle cx="23.0" cy="42.0" r="2.600" fill="#B68C47"></circle><circle cx="13.5" cy="39.5" r="2.600" fill="#B68C47"></circle><circle cx="6.5" cy="32.5" r="2.600" fill="#B68C47"></circle><circle cx="4.0" cy="23.0" r="2.600" fill="#B68C47"></circle><circle cx="6.5" cy="13.5" r="2.600" fill="#B68C47"></circle><circle cx="13.5" cy="6.5" r="2.600" fill="#B68C47"></circle><circle cx="23.0" cy="4.0" r="2.600" fill="#B68C47"></circle><circle cx="32.5" cy="6.5" r="2.600" fill="#B68C47"></circle><circle cx="39.5" cy="13.5" r="2.600" fill="#B68C47"></circle><path d="M14.500 31 23 13l8.500 18M18 25.500h10" fill="none" stroke="currentColor" stroke-width="2.200"></path></svg><span><b>Ashritha Chit Funds</b>Part of Ashritha Group</span></a><nav aria-label="Main"><a href="CfAbout.dc.html">About</a><a href="CfHowItWorks.dc.html">How it works</a><a href="CfExamples.dc.html">Examples</a><a href="CfQuestions.dc.html">Questions</a><a href="CfBranches.dc.html">Branches</a><a href="CfSupport.dc.html">Support</a></nav><details class="c-menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h18"></path></svg></summary><div><a href="CfHome.dc.html">Home</a><a href="CfAbout.dc.html">About</a><a href="CfHowItWorks.dc.html">How it works</a><a href="CfExamples.dc.html">Examples</a><a href="CfQuestions.dc.html">Questions</a><a href="CfBranches.dc.html">Branches</a><a href="CfSupport.dc.html">Support</a><a href="CfChecklist.dc.html" aria-current="page">Visit checklist</a><a href="CfDisclosures.dc.html">Disclosures and privacy</a></div></details></div></header><main>
+<section class="v"><h1>Your questions, on one page</h1><p class="lead">Tick what you want to ask. Questions you added while reading are already on the sheet.</p><div class="g"><div><sc-for list="{{ groups }}" as="g" hint-placeholder-count="3"><fieldset><legend>{{ g.name }}</legend><sc-for list="{{ g.items }}" as="c" hint-placeholder-count="3"><label class="ck"><input type="checkbox" checked="{{ c.on }}" onChange="{{ c.tog }}"><span>{{ c.q }}</span></label></sc-for></fieldset></sc-for></div>
+<div class="pap"><h2>For my branch visit</h2><ol><sc-for list="{{ picked }}" as="p" hint-placeholder-count="3"><li><span>{{ p.q }}</span><button type="button" aria-label="Remove this question" onClick="{{ p.rm }}"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17"></path></svg></button></li></sc-for><sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}"><li><span>Nothing here yet. Tick a question to begin.</span><span></span></li></sc-if></ol><div class="cta"><button type="button" class="btn" onClick="{{ copy }}">Copy list</button><button type="button" class="btn" onClick="{{ print }}">Print</button><button type="button" class="btn" onClick="{{ clear }}">Clear all</button></div><p class="say" role="status">{{ say }}</p></div></div></section></main><footer class="c-foot"><div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cols"><p class="pf">Understand it first. Then visit.</p><ul><li><a href="CfAbout.dc.html">About</a></li><li><a href="CfHowItWorks.dc.html">How it works</a></li><li><a href="CfExamples.dc.html">Financial examples</a></li><li><a href="CfQuestions.dc.html">Questions and glossary</a></li></ul><ul><li><a href="CfBranches.dc.html">Branches</a></li><li><a href="CfSupport.dc.html">Customer support</a></li><li><a href="CfChecklist.dc.html">Visit checklist</a></li><li><a href="CfDisclosures.dc.html">Disclosures and privacy</a></li></ul></div><div class="fine"><p>This website is for information. You cannot join, pay, bid or upload documents here. Every figure is a fictional educational illustration and does not describe a customer's payment obligation or a promised return.</p><p>Ashritha Chit Funds is part of Ashritha Group. Registration and legal details: to be supplied.</p></div></footer><div class="dockw"><nav class="dock" aria-label="Switch business"><a href="Main.dc.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13h24l-2.500 13a2 2 0 0 1-2 1.500h-15a2 2 0 0 1-2-1.500z"></path><path d="M10 13l4-8M22 13l-4-8M13 18v5M19 18v5"></path></svg><span>Ashritha<b>Supermarket</b></span></a><a href="CfHome.dc.html" aria-current="page"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><ellipse cx="16" cy="8" rx="10" ry="4"></ellipse><path d="M6 8v8c0 2.200 4.500 4 10 4s10-1.800 10-4V8M6 16v8c0 2.200 4.500 4 10 4s10-1.800 10-4v-8"></path></svg><span>Ashritha<b>Chit Funds</b></span></a></nav></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1934}}'>
+class Component extends DCLogic {
+state = { list: ["May I see the registration details of this chit?", "What is the commission, and are there any other charges?", "What happens if I miss a contribution?"], say: 'Kept on this device only.' };
+componentDidMount() { try { const l = JSON.parse(localStorage.getItem('ashritha-visit') || 'null'); if (l) this.setState({ list: this.state.list.concat(l.filter(x => !this.state.list.includes(x))) }); } catch (e) {} }
+put(list, say) { this.setState({ list, say }); try { localStorage.setItem('ashritha-visit', JSON.stringify(list)); } catch (e) {} }
+renderVals() {
+  const C = [["About the group", ["How many tickets are in this chit, and for how many months?", "May I see the registration details of this chit?", "How is a subscriber selected each month?"]], ["About the money", ["What is the commission, and are there any other charges?", "How is the discount shared among subscribers?", "What security must I give if I am selected?"]], ["If things change", ["What happens if I miss a contribution?", "Can I leave before the chit ends?", "Who do I write to if I have a complaint?"]]], L = this.state.list;
+  const tog = q => L.includes(q) ? this.put(L.filter(x => x !== q), 'Question removed.') : this.put(L.concat(q), 'Question added.');
+  return { say: this.state.say, empty: !L.length,
+    groups: C.map(g => ({ name: g[0], items: g[1].map(q => ({ q, on: L.includes(q), tog: () => tog(q) })) })),
+    picked: L.map(q => ({ q, rm: () => this.put(L.filter(x => x !== q), 'Question removed.') })),
+    clear: () => this.put([], 'List cleared.'),
+    copy: () => { const t = L.map((q, i) => (i + 1) + '. ' + q).join('\n'); const no = () => this.setState({ say: 'Copying is blocked here. Select the list and copy it by hand.' }); try { navigator.clipboard.writeText(t).then(() => this.setState({ say: 'List copied.' }), no); } catch (e) { no(); } },
+    print: () => { this.setState({ say: 'Opening the print view.' }); try { window.print(); } catch (e) {} } };
+}}
+</script>
+</body>
+</html>

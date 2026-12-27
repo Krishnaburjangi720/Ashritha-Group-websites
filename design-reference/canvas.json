@@ -1,0 +1,611 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5503,
+      "title": "Home",
+      "expand": "fill",
+      "page": "sd",
+      "is_interactive": true
+    },
+    {
+      "file": "SmDepartments.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 7526,
+      "title": "Departments",
+      "expand": "fill",
+      "page": "sd",
+      "is_interactive": true
+    },
+    {
+      "file": "SmExperience.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 7633,
+      "title": "Experience",
+      "expand": "fill",
+      "page": "sd",
+      "is_interactive": true
+    },
+    {
+      "file": "SmStores.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 3002,
+      "title": "Stores",
+      "expand": "fill",
+      "page": "sd",
+      "is_interactive": true
+    },
+    {
+      "file": "SmAbout.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 4201,
+      "title": "About",
+      "expand": "fill",
+      "page": "sd",
+      "is_interactive": true
+    },
+    {
+      "file": "SmContact.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 2456,
+      "title": "Contact",
+      "expand": "fill",
+      "page": "sd",
+      "is_interactive": true
+    },
+    {
+      "file": "SmPrivacy.dc.html",
+      "x": 9120,
+      "y": 0,
+      "w": 1440,
+      "h": 2090,
+      "title": "Privacy",
+      "expand": "fill",
+      "page": "sd",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletMain.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 834,
+      "h": 4946,
+      "title": "Home, tablet",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletSmDepartments.dc.html",
+      "x": 914,
+      "y": 0,
+      "w": 834,
+      "h": 6033,
+      "title": "Departments, tablet",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletSmExperience.dc.html",
+      "x": 1828,
+      "y": 0,
+      "w": 834,
+      "h": 5866,
+      "title": "Experience, tablet",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletSmStores.dc.html",
+      "x": 2742,
+      "y": 0,
+      "w": 834,
+      "h": 3061,
+      "title": "Stores, tablet",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletSmAbout.dc.html",
+      "x": 3656,
+      "y": 0,
+      "w": 834,
+      "h": 4312,
+      "title": "About, tablet",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletSmContact.dc.html",
+      "x": 4570,
+      "y": 0,
+      "w": 834,
+      "h": 2633,
+      "title": "Contact, tablet",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletSmPrivacy.dc.html",
+      "x": 5484,
+      "y": 0,
+      "w": 834,
+      "h": 2168,
+      "title": "Privacy, tablet",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneMain.dc.html",
+      "x": 0,
+      "y": 6673,
+      "w": 390,
+      "h": 5296,
+      "title": "Home, phone",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneSmDepartments.dc.html",
+      "x": 470,
+      "y": 6673,
+      "w": 390,
+      "h": 5445,
+      "title": "Departments, phone",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneSmExperience.dc.html",
+      "x": 940,
+      "y": 6673,
+      "w": 390,
+      "h": 7687,
+      "title": "Experience, phone",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneSmStores.dc.html",
+      "x": 1410,
+      "y": 6673,
+      "w": 390,
+      "h": 2868,
+      "title": "Stores, phone",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneSmAbout.dc.html",
+      "x": 1880,
+      "y": 6673,
+      "w": 390,
+      "h": 4043,
+      "title": "About, phone",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneSmContact.dc.html",
+      "x": 2350,
+      "y": 6673,
+      "w": 390,
+      "h": 3263,
+      "title": "Contact, phone",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneSmPrivacy.dc.html",
+      "x": 2820,
+      "y": 6673,
+      "w": 390,
+      "h": 2657,
+      "title": "Privacy, phone",
+      "expand": "fill",
+      "page": "sm",
+      "is_interactive": true
+    },
+    {
+      "file": "CfHome.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6110,
+      "title": "Home",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfAbout.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 3658,
+      "title": "About",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfHowItWorks.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 4481,
+      "title": "How it works",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfExamples.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 4836,
+      "title": "Financial examples",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfQuestions.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 3576,
+      "title": "Questions and knowledge centre",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfBranches.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 3021,
+      "title": "Branches",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfSupport.dc.html",
+      "x": 9120,
+      "y": 0,
+      "w": 1440,
+      "h": 3405,
+      "title": "Customer support",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfChecklist.dc.html",
+      "x": 10640,
+      "y": 0,
+      "w": 1440,
+      "h": 1934,
+      "title": "Visit checklist",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "CfDisclosures.dc.html",
+      "x": 12160,
+      "y": 0,
+      "w": 1440,
+      "h": 2528,
+      "title": "Disclosures and privacy",
+      "expand": "fill",
+      "page": "cd",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfHome.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 834,
+      "h": 6141,
+      "title": "Home, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfAbout.dc.html",
+      "x": 914,
+      "y": 0,
+      "w": 834,
+      "h": 3093,
+      "title": "About, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfHowItWorks.dc.html",
+      "x": 1828,
+      "y": 0,
+      "w": 834,
+      "h": 4545,
+      "title": "How it works, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfExamples.dc.html",
+      "x": 2742,
+      "y": 0,
+      "w": 834,
+      "h": 5743,
+      "title": "Financial examples, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfQuestions.dc.html",
+      "x": 3656,
+      "y": 0,
+      "w": 834,
+      "h": 3927,
+      "title": "Questions and knowledge centre, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfBranches.dc.html",
+      "x": 4570,
+      "y": 0,
+      "w": 834,
+      "h": 3889,
+      "title": "Branches, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfSupport.dc.html",
+      "x": 5484,
+      "y": 0,
+      "w": 834,
+      "h": 3323,
+      "title": "Customer support, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfChecklist.dc.html",
+      "x": 6398,
+      "y": 0,
+      "w": 834,
+      "h": 2440,
+      "title": "Visit checklist, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "TabletCfDisclosures.dc.html",
+      "x": 7312,
+      "y": 0,
+      "w": 834,
+      "h": 2737,
+      "title": "Disclosures and privacy, tablet",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfHome.dc.html",
+      "x": 0,
+      "y": 6781,
+      "w": 390,
+      "h": 6326,
+      "title": "Home, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfAbout.dc.html",
+      "x": 470,
+      "y": 6781,
+      "w": 390,
+      "h": 3634,
+      "title": "About, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfHowItWorks.dc.html",
+      "x": 940,
+      "y": 6781,
+      "w": 390,
+      "h": 4967,
+      "title": "How it works, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfExamples.dc.html",
+      "x": 1410,
+      "y": 6781,
+      "w": 390,
+      "h": 5830,
+      "title": "Financial examples, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfQuestions.dc.html",
+      "x": 1880,
+      "y": 6781,
+      "w": 390,
+      "h": 4929,
+      "title": "Questions and knowledge centre, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfBranches.dc.html",
+      "x": 2350,
+      "y": 6781,
+      "w": 390,
+      "h": 3456,
+      "title": "Branches, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfSupport.dc.html",
+      "x": 2820,
+      "y": 6781,
+      "w": 390,
+      "h": 3497,
+      "title": "Customer support, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfChecklist.dc.html",
+      "x": 3290,
+      "y": 6781,
+      "w": 390,
+      "h": 2867,
+      "title": "Visit checklist, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "PhoneCfDisclosures.dc.html",
+      "x": 3760,
+      "y": 6781,
+      "w": 390,
+      "h": 3620,
+      "title": "Disclosures and privacy, phone",
+      "expand": "fill",
+      "page": "cm",
+      "is_interactive": true
+    },
+    {
+      "file": "Dock.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1421,
+      "title": "Business dock",
+      "expand": "fill",
+      "page": "dk",
+      "is_interactive": true
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n2",
+      "x": -1100,
+      "y": 20,
+      "w": 240,
+      "maxW": 900,
+      "text": "Tablet",
+      "kind": "title1",
+      "page": "sm"
+    },
+    {
+      "id": "n3",
+      "x": -1100,
+      "y": 6693,
+      "w": 240,
+      "maxW": 900,
+      "text": "Phone",
+      "kind": "title1",
+      "page": "sm"
+    },
+    {
+      "id": "n5",
+      "x": -1100,
+      "y": 20,
+      "w": 240,
+      "maxW": 900,
+      "text": "Tablet",
+      "kind": "title1",
+      "page": "cm"
+    },
+    {
+      "id": "n6",
+      "x": -1100,
+      "y": 6801,
+      "w": 240,
+      "maxW": 900,
+      "text": "Phone",
+      "kind": "title1",
+      "page": "cm"
+    }
+  ],
+  "launch": {
+    "view": "canvas",
+    "page": "sd"
+  },
+  "pages": [
+    {
+      "id": "sd",
+      "name": "Supermarket desktop"
+    },
+    {
+      "id": "sm",
+      "name": "Supermarket tablet and phone"
+    },
+    {
+      "id": "cd",
+      "name": "Chit Funds desktop"
+    },
+    {
+      "id": "cm",
+      "name": "Chit Funds tablet and phone"
+    },
+    {
+      "id": "dk",
+      "name": "Business dock"
+    }
+  ]
+}

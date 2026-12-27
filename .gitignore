@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output & TypeScript incremental cache
+dist/
+*.tsbuildinfo
+
+# Vite & editor caches
+.vite/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+!.env.example

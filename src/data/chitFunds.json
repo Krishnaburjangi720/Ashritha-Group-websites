@@ -1,0 +1,629 @@
+{
+  "brand": {
+    "name": "Ashritha Chit Funds",
+    "subline": "Part of Ashritha Group",
+    "homePath": "/chit-funds",
+    "themeColor": "#132C46"
+  },
+  "navigation": [
+    { "label": "Home", "to": "/chit-funds" },
+    { "label": "About", "to": "/chit-funds/about" },
+    { "label": "Services & How It Works", "to": "/chit-funds/how-it-works" },
+    { "label": "Values & Office", "to": "/chit-funds/office" },
+    { "label": "Branches & Contact", "to": "/chit-funds/branches" }
+  ],
+  "disclosuresLink": {
+    "label": "Disclosures & privacy",
+    "to": "/chit-funds/disclosures"
+  },
+  "home": {
+    "seoTitle": "Ashritha Chit Funds — Structured Group Savings & Corporate Identity",
+    "seoDescription": "Ashritha Chit Funds is the financial stewardship business of Ashritha Group, focused on transparent agreements, education-first clarity and branch hospitality.",
+    "hero": {
+      "headlineLines": ["Save Together.", "Grow Together."],
+      "subheadline": "Structured monthly group savings anchored in written agreements, clear rules and calm face-to-face guidance before any commitment is made.",
+      "image": "/assets/cf-hero-pot-coins.webp",
+      "alt": "A polished brass pot brimming with gold coins on a deep navy table, surrounded by twenty equal stacks of coins",
+      "primaryCta": { "label": "See how chit funds work", "to": "/chit-funds/how-it-works" },
+      "secondaryCta": { "label": "Find a branch", "to": "/chit-funds/branches" }
+    },
+    "noticeRibbon": {
+      "text": "Informational corporate showcase only — you cannot enroll, bid, compare plans or make payments online.",
+      "linkLabel": "Read disclosures",
+      "linkTo": "/chit-funds/disclosures"
+    },
+    "intro": {
+      "statement": "Ashritha Chit Funds is the chit fund business of Ashritha Group. Our first responsibility is clarity, because a chit is a shared multi-month commitment.",
+      "body": "Explore how the cycle operates conceptually, inspect our office infrastructure standards and review what to ask when sitting down at a branch.",
+      "linkLabel": "About Ashritha Chit Funds",
+      "linkTo": "/chit-funds/about"
+    },
+    "cycleOverview": {
+      "heading": "One month in a chit cycle",
+      "stages": [
+        {
+          "id": "contribute",
+          "title": "Everyone contributes",
+          "description": "Every ticket in the group pays the same agreed monthly amount into the collective pot."
+        },
+        {
+          "id": "select",
+          "title": "One ticket is selected",
+          "description": "The selection method — such as an open auction or scheduled draw — is stated clearly in the agreement."
+        },
+        {
+          "id": "disburse",
+          "title": "Net amount is disbursed",
+          "description": "The selected subscriber receives the pooled amount less the agreed discount, recorded in full."
+        },
+        {
+          "id": "continue",
+          "title": "The group continues",
+          "description": "All members keep contributing steadily each month until every ticket in the group has had its turn."
+        }
+      ]
+    },
+    "servicesPreview": {
+      "heading": "Built on transparency and record stewardship",
+      "items": [
+        {
+          "title": "The step-by-step walkthrough",
+          "description": "Follow a visual 20-member circle from initial group formation to final cycle completion.",
+          "to": "/chit-funds/how-it-works"
+        },
+        {
+          "title": "Services & role clarity",
+          "description": "Understand what the foreman manages, what a ticket represents and how documentation works.",
+          "to": "/chit-funds/how-it-works#services"
+        },
+        {
+          "title": "Values & branch infrastructure",
+          "description": "Step inside our consultation spaces, ledger practices and customer commitment charter.",
+          "to": "/chit-funds/office"
+        }
+      ]
+    },
+    "faqPreview": {
+      "heading": "Questions asked often",
+      "ctaLabel": "All values, office & FAQs",
+      "ctaTo": "/chit-funds/office#faqs",
+      "items": [
+        {
+          "question": "Is a chit fund the same as a bank deposit?",
+          "answer": "No. A chit fund is a mutual contractual arrangement among a defined group of subscribers managed by a foreman. It is not a deposit account and does not offer a fixed rate of interest."
+        },
+        {
+          "question": "Can I enroll or transact through this website?",
+          "answer": "No. This website is strictly an informational corporate showcase. Every enrollment takes place in person after reading the full printed agreement at a branch."
+        },
+        {
+          "question": "Do subscribers keep contributing after receiving the pot?",
+          "answer": "Yes. Receiving the net amount during a cycle does not end participation — every subscriber continues paying monthly contributions through the final month."
+        }
+      ]
+    },
+    "branchPreview": {
+      "heading": "Talk it through at a branch",
+      "body": "Bring your questions, sit down unhurriedly and take the printed agreement home to read before deciding. Branch entries shown here are placeholders awaiting verification.",
+      "ctaLabel": "View branches & contact",
+      "ctaTo": "/chit-funds/branches",
+      "image": "/assets/cf-branch-dusk.webp",
+      "alt": "Illustrative Ashritha Chit Funds branch exterior at dusk with classical columns and warm lit windows"
+    }
+  },
+  "about": {
+    "seoTitle": "About Ashritha Chit Funds — Brand Story, Mission & Vision",
+    "seoDescription": "Discover the corporate identity, brand story, mission, vision and stewardship values of Ashritha Chit Funds.",
+    "hero": {
+      "headline": "A company built to be questioned",
+      "caption": "Every chit begins with a written agreement. Ours is written to be read carefully.",
+      "image": "/assets/cf-ledger-desk.webp",
+      "alt": "A teal leather Ashritha Chit Funds ledger with brass corner protectors, fountain pen, reading glasses and gold coins on a navy desk"
+    },
+    "overview": {
+      "statement": "Ashritha Chit Funds organizes disciplined groups of savers who contribute an equal amount each month and take orderly turns receiving the pooled fund.",
+      "columns": [
+        "Mutual rotating savings have supported Indian households and small enterprises for generations. What determines trust is disciplined administration: who joins the group, how each term is spelled out on paper, how auctions are recorded and how members are supported throughout the tenure.",
+        "This website publishes those principles openly before anyone ever steps into a branch — reflecting Ashritha Group's belief that informed members build the strongest groups."
+      ]
+    },
+    "story": {
+      "badge": "Placeholder brand story — pending corporate sign-off",
+      "heading": "Our brand story",
+      "paragraphs": [
+        "Ashritha Chit Funds represents the financial stewardship arm of Ashritha Group. Born from the conviction that community-rooted savings deserve institutional rigor and crystal-clear communication, our brand prioritizes explanation before enrollment.",
+        "Instead of opaque jargon or hurried paperwork, every interaction inside an Ashritha Chit Funds office is designed around calm conversation, well-lit documentation tables and transparent record-keeping from the first month to the last.",
+        "Verified founding milestones, leadership biographies and statutory registration histories are preserved in placeholder format below until formally released by Ashritha Group."
+      ]
+    },
+    "missionVision": {
+      "mission": {
+        "badge": "Placeholder mission statement",
+        "title": "Our Mission",
+        "statement": "To administer transparent, well-documented chit groups with disciplined governance, plain-spoken member guidance and dignified branch service across every community we serve."
+      },
+      "vision": {
+        "badge": "Placeholder vision statement",
+        "title": "Our Vision",
+        "statement": "To stand as a benchmark for ethical chit fund stewardship under Ashritha Group — trusted by families and businesses alike for clarity, integrity and enduring personal service."
+      }
+    },
+    "corporateTable": {
+      "heading": "Part of Ashritha Group",
+      "description": "Ashritha Chit Funds operates as an independent financial division within Ashritha Group with dedicated premises, statutory compliance records and member support teams.",
+      "rows": [
+        { "label": "Legal corporate name", "value": "To be supplied by Ashritha Group [Placeholder]", "isPlaceholder": true },
+        { "label": "Chit registration & statutory details", "value": "To be supplied and verified [Placeholder]", "isPlaceholder": true },
+        { "label": "Registered head office", "value": "Address to be supplied [Placeholder]", "isPlaceholder": true },
+        { "label": "Board of directors", "value": "Names & designations to be supplied [Placeholder]", "isPlaceholder": true },
+        { "label": "Applicable regulatory authority", "value": "To be published upon statutory confirmation [Placeholder]", "isPlaceholder": true }
+      ]
+    }
+  },
+  "howItWorks": {
+    "seoTitle": "Chit Fund Services & How It Works — Ashritha Chit Funds",
+    "seoDescription": "Explore an overview of Ashritha Chit Funds services, interactive conceptual 20-member walkthrough, role definitions and glossary.",
+    "hero": {
+      "headline": "Twenty seats around one shared pot",
+      "subtitle": "Walk step-by-step through how a traditional monthly chit cycle works conceptually — presented purely for clarity, without calculators or plan comparisons."
+    },
+    "servicesOverview": {
+      "heading": "Overview of chit fund services",
+      "intro": "Ashritha Chit Funds focuses on structured administration, clear agreements and accountable member support across the entire lifecycle of a group.",
+      "services": [
+        {
+          "number": "01",
+          "title": "Structured Group Savings Administration",
+          "summary": "Forming balanced monthly groups with clear rules and fixed member counts.",
+          "detail": "Each group brings together a defined number of tickets over a matching number of months, ensuring every participant understands the cadence before joining."
+        },
+        {
+          "number": "02",
+          "title": "Transparent Auction & Draw Management",
+          "summary": "Orderly monthly selection governed strictly by the signed agreement.",
+          "detail": "Whether conducted by open bidding within statutory limits or scheduled draw, proceedings follow recorded group procedures observed by members."
+        },
+        {
+          "number": "03",
+          "title": "Documented Passbook & Ledger Stewardship",
+          "summary": "Written receipts, passbooks and verifiable branch records for every entry.",
+          "detail": "Every monthly contribution, discount distribution and net disbursement is logged neatly so subscribers can review their standing in person."
+        },
+        {
+          "number": "04",
+          "title": "Personal Branch Consultation & Support",
+          "summary": "Unhurried face-to-face explanations before, during and after completion.",
+          "detail": "Branch staff walk prospective members through agreement clauses, security expectations and grievance pathways prior to any commitment."
+        }
+      ]
+    },
+    "interactiveRing": {
+      "heading": "Visual cycle walkthrough",
+      "subtitle": "Select any stage below to watch how twenty members move through a single illustrative monthly cycle.",
+      "badge": "Conceptual educational diagram — not an offer",
+      "memberCount": 20,
+      "selectedTicket": 7,
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Group seats are formed",
+          "description": "Every ticket in the twenty-seat circle is allocated to a subscriber, and every participant signs the exact same written chit agreement.",
+          "centerTop": "Group size",
+          "centerMid": "20 Seats",
+          "centerLow": "equal tickets",
+          "mode": "dim"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Everyone contributes equally",
+          "description": "At each monthly milestone, all twenty tickets contribute the same pre-agreed share to assemble the collective gross pot.",
+          "centerTop": "Monthly pool",
+          "centerMid": "100%",
+          "centerLow": "all 20 contribute",
+          "mode": "all-in"
+        },
+        {
+          "stepNumber": 3,
+          "title": "One ticket is selected",
+          "description": "Using the method specified in the agreement — such as an auction or lot draw — one non-prized subscriber (shown here as seat 7) is chosen for that month.",
+          "centerTop": "Selected seat",
+          "centerMid": "Seat 7",
+          "centerLow": "turn for this month",
+          "mode": "winner"
+        },
+        {
+          "stepNumber": 4,
+          "title": "Agreed discount is applied",
+          "description": "When selection occurs by auction, the chosen subscriber agrees to a discount off the gross pot, which is documented and shared as set out in the agreement.",
+          "centerTop": "Deduction",
+          "centerMid": "Discount",
+          "centerLow": "per agreement rules",
+          "mode": "winner"
+        },
+        {
+          "stepNumber": 5,
+          "title": "Net amount is disbursed",
+          "description": "Seat 7 receives the pooled amount minus the discount and statutory foreman commission, upon providing agreed security for remaining months.",
+          "centerTop": "Disbursement",
+          "centerMid": "Net Pot",
+          "centerLow": "paid to seat 7",
+          "mode": "winner"
+        },
+        {
+          "stepNumber": 6,
+          "title": "Everyone continues together",
+          "description": "The circle resets for the next month. Seat 7 has received its turn, yet continues contributing alongside all other members until month 20 finishes.",
+          "centerTop": "Continuity",
+          "centerMid": "Full Term",
+          "centerLow": "until all seats win",
+          "mode": "all-in"
+        }
+      ]
+    },
+    "coreDefinitions": {
+      "subscriber": {
+        "title": "Subscriber",
+        "body": "An individual or entity who signs the chit agreement, holds one or more tickets and commits to contributing steadily across every month of the tenure."
+      },
+      "ticket": {
+        "title": "Ticket",
+        "body": "A single unit of participation inside a group — representing one monthly share paid in and one turn to receive the pooled pot."
+      }
+    },
+    "conceptualStructure": {
+      "heading": "How a single disbursement is structured",
+      "badge": "Conceptual structure only",
+      "blocks": [
+        {
+          "label": "Pooled Contributions",
+          "description": "Combined monthly shares from all tickets in the group"
+        },
+        {
+          "label": "Discount & Commission",
+          "description": "Deductions governed strictly by the signed chit agreement"
+        },
+        {
+          "label": "Net Payout",
+          "description": "Remaining amount paid to the selected subscriber"
+        }
+      ],
+      "footnote": "Your printed chit agreement defines exact foreman commission, auction discount limits, dividend sharing and security requirements before any signature."
+    },
+    "tenureContinuation": {
+      "heading": "Receiving a turn is not the end",
+      "body": "Even if Seat 7 is selected in Month 6, the obligation continues across all twenty months — ensuring the remaining fourteen seats receive their own fair turn in later months.",
+      "totalMonths": 20,
+      "selectedMonth": 6,
+      "legend": [
+        "Every column marks an equal monthly contribution",
+        "Month 6: Seat 7 receives its net pot and keeps paying through Month 20"
+      ]
+    },
+    "glossary": {
+      "heading": "Key terms in plain words",
+      "terms": [
+        { "term": "Agreement", "definition": "The binding written contract detailing rules, tenure, limits and remedies for a chit group." },
+        { "term": "Auction", "definition": "A transparent bidding process where eligible subscribers offer a discount to claim that month's pot." },
+        { "term": "Commission", "definition": "The regulated fee retained by the foreman for organizing, guaranteeing and administering the group." },
+        { "term": "Contribution", "definition": "The regular monthly installment committed per ticket by each subscriber." },
+        { "term": "Discount", "definition": "The portion of the pooled fund given up by a selected subscriber, governed by agreement caps." },
+        { "term": "Dividend", "definition": "The share of the auction discount credited back to participating subscribers per agreement terms." },
+        { "term": "Draw", "definition": "A neutral lot-based selection used when multiple tickets match or when prescribed by group rules." },
+        { "term": "Foreman", "definition": "The registered company responsible for assembling, documenting, conducting and settling the chit." },
+        { "term": "Gross Amount", "definition": "The total value of all monthly ticket contributions pooled before deductions." },
+        { "term": "Net Amount", "definition": "The actual amount disbursed to the selected subscriber after applicable deductions." },
+        { "term": "Security", "definition": "Assurances or sureties provided by a prized subscriber covering remaining future contributions." },
+        { "term": "Subscriber", "definition": "Any verified participant holding a ticket in the chit group." }
+      ]
+    },
+    "nextStep": {
+      "statement": "Step inside our offices and read our customer commitment charter.",
+      "ctaLabel": "Explore values & office showcase",
+      "ctaTo": "/chit-funds/office"
+    }
+  },
+  "officeValues": {
+    "seoTitle": "Company Values, Customer Commitment & Office Showcase — Ashritha Chit Funds",
+    "seoDescription": "Explore Ashritha Chit Funds' core company values, customer commitment charter, branch office infrastructure and frequently asked questions.",
+    "hero": {
+      "headline": "Stewardship you can see",
+      "subtitle": "Calm branch interiors, documented records and honest answers — built around long-term trust rather than quick persuasion."
+    },
+    "values": {
+      "heading": "What we hold ourselves to",
+      "items": [
+        {
+          "title": "Explain first",
+          "body": "No prospective subscriber should join a chit group they could not confidently explain aloud to family."
+        },
+        {
+          "title": "Write it down",
+          "body": "Every promise, commission, security expectation and payment receipt belongs cleanly on paper."
+        },
+        {
+          "title": "Promise less",
+          "body": "A chit group is a mutual arrangement, never a guaranteed return — and we never frame it otherwise."
+        }
+      ]
+    },
+    "customerCommitment": {
+      "heading": "Customer commitment standards",
+      "subtitle": "Our operational discipline centers on protecting subscriber clarity from first inquiry to final cycle settlement.",
+      "pillars": [
+        {
+          "title": "Unhurried Agreement Review",
+          "description": "Visitors are encouraged to carry sample agreements home and inspect every clause before signing."
+        },
+        {
+          "title": "Clear Receipt & Passbook Auditability",
+          "description": "Every branch installment and payout carries dated acknowledgement matching central ledger registers."
+        },
+        {
+          "title": "Structured Grievance Redressal",
+          "description": "Written concerns follow a clear three-tier escalation route from Branch Manager to Grievance Officer and Regulator."
+        }
+      ]
+    },
+    "officeShowcase": {
+      "heading": "Office & infrastructure showcase",
+      "subtitle": "Our physical offices are thoughtfully appointed for quiet financial conversations, transparent monthly proceedings and meticulous record keeping.",
+      "badge": "Illustrative office visuals — awaiting verified site photography",
+      "gallery": [
+        {
+          "title": "Ledger & Documentation Desk",
+          "caption": "Every subscriber group maintains bound ledger records alongside passbooks for calm in-person verification.",
+          "image": "/assets/cf-ledger-desk.webp",
+          "alt": "Bound teal ledger embossed with Ashritha Chit Funds, brass corner guards, pen and glasses on a navy desk"
+        },
+        {
+          "title": "Daytime Branch Architecture",
+          "caption": "Classical columned facades designed for quiet dignity, natural daylight and clear street visibility.",
+          "image": "/assets/cf-branch-day.webp",
+          "alt": "Daytime architectural front of an Ashritha Chit Funds branch with white columns and navy signboard"
+        },
+        {
+          "title": "Evening Member Service Front",
+          "caption": "Warmly illuminated branch lobbies welcoming working families for post-work consultations.",
+          "image": "/assets/cf-branch-dusk.webp",
+          "alt": "Evening architectural front of an Ashritha Chit Funds branch with lit reception windows"
+        }
+      ],
+      "facilities": [
+        {
+          "title": "Private Consultation Rooms",
+          "detail": "Quiet seated tables where prospective subscribers read agreements and ask questions privately without counter noise.",
+          "standard": "Member privacy"
+        },
+        {
+          "title": "Auction & Draw Observation Hall",
+          "detail": "Dedicated seating area where monthly selection proceedings happen openly with clear timing boards.",
+          "standard": "Process transparency"
+        },
+        {
+          "title": "Secured Ledger & Vault Room",
+          "detail": "Organized physical archive for original chit agreements, surety records and dated audit registers.",
+          "standard": "Record integrity"
+        },
+        {
+          "title": "Accessible Branch Reception",
+          "detail": "Ground-level step-free entry, clear signage and dedicated customer support desks.",
+          "standard": "Visitor accessibility"
+        }
+      ]
+    },
+    "supportLanes": {
+      "heading": "Start with the right desk",
+      "general": {
+        "title": "I have a general question",
+        "body": "Review our plain-language explanations below, or visit any branch counter during working hours to speak face-to-face.",
+        "links": [
+          { "label": "How chit funds work", "to": "/chit-funds/how-it-works" },
+          { "label": "Branch locations", "to": "/chit-funds/branches" }
+        ]
+      },
+      "existingMember": {
+        "title": "I am already a subscriber",
+        "body": "Your home branch holds your official records. This website has no login portal or dashboard. When visiting your branch, please bring:",
+        "checklistItems": [
+          "Your signed copy of the chit agreement",
+          "Your subscriber passbook or dated payment receipts",
+          "Your ticket number and group reference code"
+        ]
+      },
+      "grievance": {
+        "title": "Raising a formal concern",
+        "body": "Every concern should be recorded in writing with a dated acknowledgement. If one tier does not resolve it, escalate cleanly to the next:",
+        "steps": [
+          { "title": "Branch Manager", "detail": "Submit a written note at your branch and request a dated receipt stamp." },
+          { "title": "Corporate Grievance Officer", "detail": "Designated officer details to be supplied and verified [Placeholder]." },
+          { "title": "Statutory Regulator", "detail": "Applicable state Chit Registrar contact details to be supplied and verified [Placeholder]." }
+        ]
+      }
+    },
+    "faqs": {
+      "heading": "Frequently asked questions",
+      "groups": [
+        {
+          "groupTitle": "Fundamentals",
+          "items": [
+            {
+              "question": "What is a chit fund?",
+              "answer": "A chit fund is a mutual savings and credit arrangement where a fixed number of subscribers contribute an equal sum every month for an equal number of months, and one member receives the pooled amount each cycle."
+            },
+            {
+              "question": "Is a chit fund the same as a bank deposit?",
+              "answer": "No. It is a contractual agreement among group participants managed by a foreman, rather than an interest-bearing deposit product."
+            },
+            {
+              "question": "Can I sign up or pay installments on this website?",
+              "answer": "No. This site serves purely as a corporate showcase and educational resource. Enrollment and transactions happen strictly at verified offices."
+            }
+          ]
+        },
+        {
+          "groupTitle": "Member Obligations",
+          "items": [
+            {
+              "question": "Do I continue paying monthly shares after receiving the pot?",
+              "answer": "Yes. Every subscriber pays their full monthly contribution across the entire duration of the chit group so later recipients receive their fair pool."
+            },
+            {
+              "question": "Is any specific financial return guaranteed?",
+              "answer": "No. Outcomes depend entirely on the terms of the signed agreement, when a subscriber is selected and the discounts agreed across the group."
+            },
+            {
+              "question": "What happens if a subscriber anticipates a late payment?",
+              "answer": "Contact the branch as early as possible. Your chit agreement sets out grace rules, notice procedures and remedies for delayed contributions."
+            }
+          ]
+        },
+        {
+          "groupTitle": "Visiting a Branch",
+          "items": [
+            {
+              "question": "What documents should I ask to inspect at an office?",
+              "answer": "Request the full chit agreement, registration details for the specific chit group, stated foreman commission, security norms and missed-payment provisions."
+            },
+            {
+              "question": "Can I take the agreement home before deciding?",
+              "answer": "Yes — you should always read every term comfortably in your own time without feeling pressured to sign on the spot."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "branches": {
+    "seoTitle": "Branch Locations & Contact Information — Ashritha Chit Funds",
+    "seoDescription": "View placeholder Ashritha Chit Funds branch locations, office infrastructure highlights and customer contact channels.",
+    "hero": {
+      "headline": "Sit down with us",
+      "subtitle": "A branch is where you inspect agreements, ask your questions face-to-face and decide in your own time.",
+      "badge": "Sample branches — awaiting verified location data"
+    },
+    "directoryNotice": "Both branch entries shown below are clearly marked placeholders demonstrating how verified addresses, operating hours and direct branch numbers will be presented.",
+    "locations": [
+      {
+        "id": "branch-east",
+        "badge": "Sample branch — Placeholder",
+        "name": "Demo Branch A",
+        "area": "Sample Area East [Placeholder]",
+        "address": "To be supplied once verified street address is confirmed [Placeholder]",
+        "hours": "Business hours to be added when verified [Placeholder]",
+        "phone": "Branch desk line pending verification [Placeholder]",
+        "facilities": "Private consultation rooms, auction hall seating & ground-floor step-free access",
+        "image": "/assets/cf-branch-day.webp",
+        "alt": "Illustrative daytime front of Demo Branch A with classical white columns and navy signboard"
+      },
+      {
+        "id": "branch-west",
+        "badge": "Sample branch — Placeholder",
+        "name": "Demo Branch B",
+        "area": "Sample Area West [Placeholder]",
+        "address": "To be supplied once verified street address is confirmed [Placeholder]",
+        "hours": "Business hours to be added when verified [Placeholder]",
+        "phone": "Branch desk line pending verification [Placeholder]",
+        "facilities": "Evening consultation desk, ledger archive room & visitor seating area [Placeholder]",
+        "image": "/assets/cf-branch-dusk.webp",
+        "alt": "Illustrative dusk exterior of Demo Branch B with lit lobby windows and columns"
+      }
+    ],
+    "contactChannels": {
+      "heading": "Corporate & member contact channels",
+      "subtitle": "Use the channels below once verified numbers and addresses are published. No online contact forms are collected through this site.",
+      "items": [
+        {
+          "label": "General Inquiries Line",
+          "value": "+91 00000 00000 [Placeholder — To be verified]",
+          "note": "Branch orientation and working-hour inquiries.",
+          "badge": "Placeholder number"
+        },
+        {
+          "label": "Customer Support Email",
+          "value": "support@ashrithachitfunds.example [Placeholder]",
+          "note": "General information and written correspondence.",
+          "badge": "Placeholder email"
+        },
+        {
+          "label": "Grievance Officer Desk",
+          "value": "Officer name & direct email pending verification [Placeholder]",
+          "note": "Formal written escalations and compliance notices.",
+          "badge": "Pending verification"
+        },
+        {
+          "label": "Registered Head Office",
+          "value": "Corporate headquarters address to be supplied [Placeholder]",
+          "note": "Ashritha Chit Funds central administration.",
+          "badge": "Pending verification"
+        }
+      ]
+    },
+    "visitNote": {
+      "heading": "Before stepping into a branch",
+      "body": "Review our step-by-step cycle walkthrough and common questions so your conversation with the branch manager starts from complete clarity.",
+      "ctaLabel": "Read FAQs & office standards",
+      "ctaTo": "/chit-funds/office"
+    }
+  },
+  "disclosures": {
+    "seoTitle": "Disclosures & Privacy — Ashritha Chit Funds",
+    "seoDescription": "Informational disclosures, non-solicitation notice and privacy commitments for Ashritha Chit Funds.",
+    "headline": "Disclosures and privacy",
+    "badge": "Draft disclosures for legal verification",
+    "sections": [
+      {
+        "id": "educational",
+        "title": "Informational & brand showcase purpose",
+        "paragraphs": [
+          "This website presents the corporate identity, office standards and general educational mechanics of Ashritha Chit Funds. Nothing published here constitutes financial, legal or tax advice, nor an online solicitation to subscribe."
+        ]
+      },
+      {
+        "id": "illustrations",
+        "title": "Conceptual illustrations",
+        "paragraphs": [
+          "Any visual diagrams (such as the twenty-seat monthly cycle) exist solely to explain how chit groups function in principle. They do not represent an active chit scheme, bid quote or payment schedule."
+        ]
+      },
+      {
+        "id": "no-guarantees",
+        "title": "No promised returns",
+        "paragraphs": [
+          "Outcomes in any chit group depend strictly upon the terms of the signed agreement and monthly subscriber participation. Ashritha Chit Funds makes no promise of fixed returns."
+        ]
+      },
+      {
+        "id": "legal-placeholders",
+        "title": "Verified statutory & corporate records",
+        "paragraphs": [
+          "Official legal entity name, Chit Fund Act registration numbers, registered office address, statutory authority details and Grievance Officer contact credentials are displayed as clearly marked placeholders until final legal sign-off."
+        ]
+      },
+      {
+        "id": "privacy",
+        "title": "Zero data collection & privacy",
+        "paragraphs": [
+          "This website contains no login portals, registration forms, financial calculators, payment gateways or contact submission forms. No personal data is collected, stored or transmitted to any server."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "statement": "Understand it first. Then visit.",
+    "columns": [
+      [
+        { "label": "About", "to": "/chit-funds/about" },
+        { "label": "Services & how it works", "to": "/chit-funds/how-it-works" },
+        { "label": "Values & office showcase", "to": "/chit-funds/office" }
+      ],
+      [
+        { "label": "Branches & contact", "to": "/chit-funds/branches" },
+        { "label": "Disclosures & privacy", "to": "/chit-funds/disclosures" }
+      ]
+    ],
+    "finePrint": [
+      "This website is strictly for corporate brand presentation and general information. You cannot register, pay, bid, calculate schemes or upload documents online.",
+      "Ashritha Chit Funds is part of Ashritha Group. Statutory registration and verified branch details marked as placeholders await formal publication."
+    ]
+  }
+}
