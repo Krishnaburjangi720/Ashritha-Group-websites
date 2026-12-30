@@ -21,6 +21,8 @@ export interface DockBusinessConfig {
 
 export interface GroupConfig {
   groupName: string;
+  logo: string;
+  logoAlt: string;
   siteTitleSuffix: string;
   defaultDescription: string;
   placeholderNotice: string;

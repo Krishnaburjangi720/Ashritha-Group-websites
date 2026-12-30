@@ -1,5 +1,5 @@
 import { supermarketData } from '../../data';
-import { SupermarketLogoMark } from '../../components/BrandEmblems';
+import { AshrithaGroupLogo } from '../../components/BrandEmblems';
 import { PlaceholderBadge } from '../../components/PlaceholderBadge';
 import { RevealSection } from '../../components/RevealSection';
 import { SeoHead } from '../../components/SeoHead';
@@ -105,7 +105,7 @@ export function SupermarketAbout() {
               </textPath>
             </text>
           </svg>
-          <SupermarketLogoMark />
+          <AshrithaGroupLogo variant="seal" decorative={false} />
         </div>
         <div className="sm-a-grp-tx">
           <h2>{about.groupSection.heading}</h2>

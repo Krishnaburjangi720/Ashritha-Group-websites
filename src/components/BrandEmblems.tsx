@@ -1,38 +1,37 @@
-export function SupermarketLogoMark({ className }: { className?: string }) {
+import { groupData } from '../data';
+
+export function AshrithaGroupLogo({
+  variant = 'header',
+  decorative = true,
+  className = '',
+}: {
+  variant?: 'header' | 'cf-header' | 'seal';
+  decorative?: boolean;
+  className?: string;
+}) {
+  const variantClass =
+    variant === 'cf-header'
+      ? 'brand-crest brand-crest--cf'
+      : variant === 'seal'
+        ? 'brand-crest brand-crest--seal'
+        : 'brand-crest';
+
   return (
-    <svg viewBox="0 0 44 44" aria-hidden="true" className={className}>
-      <circle cx="22" cy="22" r="22" fill="#FFBF38" />
-      <path
-        d="M22 35c-8.5 0-12-6-11-14 5 0 9 2 11 6 2-4 6-6 11-6 1 8-2.5 14-11 14z"
-        fill="#14583F"
-      />
-      <path d="M22 24c-3-4-3-10 0-15 3 5 3 11 0 15z" fill="#B63824" />
-    </svg>
+    <img
+      src={groupData.logo}
+      alt={decorative ? '' : groupData.logoAlt}
+      aria-hidden={decorative ? true : undefined}
+      className={`${variantClass} ${className}`.trim()}
+    />
   );
 }
 
-export function ChitFundsLogoMark({ className }: { className?: string }) {
-  const dots = Array.from({ length: 12 }, (_, idx) => {
-    const angle = (idx * Math.PI) / 6;
-    return {
-      cx: (23 + 19 * Math.cos(angle)).toFixed(1),
-      cy: (23 + 19 * Math.sin(angle)).toFixed(1),
-    };
-  });
+export function SupermarketLogoMark({ className }: { className?: string }) {
+  return <AshrithaGroupLogo variant="header" className={className} />;
+}
 
-  return (
-    <svg viewBox="0 0 46 46" aria-hidden="true" className={className}>
-      {dots.map((dot, idx) => (
-        <circle key={idx} cx={dot.cx} cy={dot.cy} r="2.6" fill="#B68C47" />
-      ))}
-      <path
-        d="M14.5 31 23 13l8.5 18M18 25.5h10"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2.2"
-      />
-    </svg>
-  );
+export function ChitFundsLogoMark({ className }: { className?: string }) {
+  return <AshrithaGroupLogo variant="cf-header" className={className} />;
 }
 
 export function BasketDockIcon() {

@@ -781,11 +781,6 @@
   }
 }
 
-.sm-seal-wrap svg:last-child {
-  position: absolute;
-  width: 24%;
-}
-
 .sm-a-grp-tx {
   padding: 60px var(--g) 60px 0;
 }
